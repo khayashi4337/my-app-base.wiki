@@ -1,5 +1,6 @@
 Welcome to the my-app-base wiki!
 
+[[トークン情報]]
 
 # トークン情報
 プロジェクト直下に、token.yomlファイルが必要です。
